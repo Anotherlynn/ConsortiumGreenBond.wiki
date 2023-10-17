@@ -27,3 +27,58 @@ While the use case diagram provides detailed attributes and services for entity 
 - **Purpose:** Ensures data synchronization across all nodes in the blockchain network.
 - **Constraints:** Identity must be one of supervisor, administrator, or enterprise node. Each blockchain node possesses a unique IP address, which must adhere to a specific format.
 - **Persistence:** Database objects are persistent.
+
+
+
+# Action Description
+(1) AccountAction
+
+| name       | describe                      |
+|------------|-------------------------------|
+| `fundUse()`| Upload fund usage information |
+
+(2) BondManagement
+
+| name               | describe                   |
+|--------------------|----------------------------|
+| `AddBond()`       | add bond                   |
+| `auditRequest()`  | Submit review request      |
+| `bondInfo()`      | Submit bond information    |
+| `auditReport()`   | Download audit report      |
+
+- CompanyAction
+
+| name             | describe                    |
+|------------------|-----------------------------|
+| `Registration()` | Register an account         |
+| `information()`  | Upload information          |
+| `BondInfoStats()`| Cumulative bond information |
+
+(3) UserAction
+
+| name               | describe               |
+|--------------------|------------------------|
+| `LoginAccount()`   | login system           |
+| `SearchBondInfo()` | Query bond information |
+| `SearchDetail1()`  | Query details          |
+
+(4) AdministratorAction
+
+| name               | describe               |
+|--------------------|------------------------|
+| `SearchBondInfo()` | Query bond information |
+| `SearchUserInfo()` | Query user information |
+
+(5) AuditAction
+
+| name               | describe               |
+|--------------------|------------------------|
+| `U_fineReport()`   | Upload Successful bond report |
+
+(6) InfoManagementAction
+
+| name               | describe               |
+|--------------------|------------------------|
+| `InfoMaintenance()`   | Maintain user and bond information (CRUD) |
+
+![RP71IWCn48RlUOfXporz0wbjMgIibqPFriEOpDR09YcPwOg8x-uGb89jJl-GV-Rx9rcoO9Lp6irGCH5qUveYVG3c03JXU4Q99SDfH1bAJHqWmtO3NmRqQ6SSq0jq3q-F_MA74pfVuqaMQ-SwystCnM5H42QgSOY-pPmTCaZ5p2aoQzsGBANYaHfcrLzXxaEOmIP4cO6baOGE-G9jG5_IgMJAQkQaZU1BLegNnI6lpXmpCKEF](https://github.com/Anotherlynn/ConsortiumGreenBond/assets/74956197/b96f7d06-95ba-468d-b6ba-6359e67299a3)
