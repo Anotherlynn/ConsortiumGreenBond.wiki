@@ -1,4 +1,6 @@
 Welcome to the ConsortiumGreenBond wiki!
-# High Level Design
+# [[Software Requirements Specification]]
 
-# Low Level Design
+# [[High Level Design]]
+
+# [[Low Level Design]]
