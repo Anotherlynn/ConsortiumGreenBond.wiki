@@ -30,7 +30,8 @@ While the use case diagram provides detailed attributes and services for entity 
 
 
 
-# Action Description
+**Action Description**
+
 (1) AccountAction
 
 | name       | describe                      |
@@ -94,3 +95,9 @@ More specifically:
 **Smart Contract Layer**: We will utilize the JavaScript SDK provided officially by the Hyperledger Fabric project. This will be essential in defining the logic for database operations.
 
 By adopting JavaScript across these three (arguably four) layers, we maintain a unified programming language approach. This consistency not only simplifies the development process but also alleviates potential challenges in future development and implementation phases.
+
+**Class diagram**
+
+The following is a class diagram drawn based on the above object description and action description:
+
+![VLF1Rjim3BtxAuoUjWufjcjFJHiK2D1qNPBjpbYS8zIcCeaw6CF-VPQbCb8Tz6JncNfyVAJk78DbttTLrNJWNFrW-XFGKF-jwdhn5Zr3ZrFyg0ceqT3j6DYxc6DHQHRWIxt5LZksmDhGfyyJjARVnlOvykX9QMhZjH7xzoPWsJJ64vS2fdFwys0Kvl7t4z8AE66UZyPg7gJ8JuSvVO0ITpY6pYGGvXT_wBGx2ki6s0TI0KBs](https://github.com/Anotherlynn/ConsortiumGreenBond/assets/74956197/456904af-30ad-4612-8b8a-ef87fee7641b)
