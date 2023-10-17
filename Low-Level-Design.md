@@ -82,3 +82,15 @@ While the use case diagram provides detailed attributes and services for entity 
 | `InfoMaintenance()`   | Maintain user and bond information (CRUD) |
 
 ![RP71IWCn48RlUOfXporz0wbjMgIibqPFriEOpDR09YcPwOg8x-uGb89jJl-GV-Rx9rcoO9Lp6irGCH5qUveYVG3c03JXU4Q99SDfH1bAJHqWmtO3NmRqQ6SSq0jq3q-F_MA74pfVuqaMQ-SwystCnM5H42QgSOY-pPmTCaZ5p2aoQzsGBANYaHfcrLzXxaEOmIP4cO6baOGE-G9jG5_IgMJAQkQaZU1BLegNnI6lpXmpCKEF](https://github.com/Anotherlynn/ConsortiumGreenBond/assets/74956197/b96f7d06-95ba-468d-b6ba-6359e67299a3)
+
+The system predominantly follows the conventional B/S (Browser/Server) architectural model for its design and development. A salient aspect to emphasize is the need for a smart contract layer. This layer bridges the business logic, which encompasses data verification, transmission, and storage, with the database. The implementation of this smart contract layer will be realized through smart contract code and represents a critical and challenging aspect of the project.
+
+More specifically:
+
+**User Layer**: The UI (User Interface) will be constructed using the Element framework, leveraging HTML to define the page layout. Operational logic within the page will be scripted using JavaScript.
+
+**Business Logic Layer**: Business operations will be crafted in JavaScript to define the requisite business logic.
+
+**Smart Contract Layer**: We will utilize the JavaScript SDK provided officially by the Hyperledger Fabric project. This will be essential in defining the logic for database operations.
+
+By adopting JavaScript across these three (arguably four) layers, we maintain a unified programming language approach. This consistency not only simplifies the development process but also alleviates potential challenges in future development and implementation phases.
